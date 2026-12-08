@@ -1,9 +1,9 @@
 class ToolkitCli < Formula
   desc "phData Toolkit CLI - AI-powered tools for Data, ML, and Platform engineering"
   homepage "https://toolkit.phdata.io"
-  url "https://repo.phdata.io/toolkit-cli/0.121.0/toolkit-cli-0.121.0.zip"
-  sha256 "1728ad243a45b9199a64f9ccfc65e6452f2024d8fcc144545396f9f3c3b5a0f5"
-  version "0.121.0"
+  url "https://repo.phdata.io/toolkit-cli/0.122.0/toolkit-cli-0.122.0.zip"
+  sha256 "bdba48977b90b2beee19ea4e37d5f2bdbc2d23877419c1eba3b9e255cda6a6fe"
+  version "0.122.0"
 
   depends_on "openjdk@25"
 
